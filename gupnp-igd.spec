@@ -9,7 +9,7 @@
 Summary:	Handle Internet Gateway Device port mappings
 Name:		gupnp-igd
 Version:	1.6.0
-Release:	1
+Release:	2
 Group:		System/Libraries
 License:	LGPLv2+
 Url:		https://www.gupnp.org/
@@ -20,7 +20,6 @@ BuildRequires:	gtk-doc
 BuildRequires:	pkgconfig(gobject-introspection-1.0)
 BuildRequires:	pkgconfig(gupnp-1.6) >= 0.18
 BuildRequires:	pkgconfig(python)
-BuildRequires:	pkgconfig(pygobject-2.0)
 
 %description
 GUPnP is an object-oriented open source framework for creating UPnP
@@ -57,15 +56,6 @@ Provides:	%{name}-devel = %{version}-%{release}
 
 %description -n %{devname}
 Files for development with gupnp-igd.
-
-%package -n python-%{name}
-Summary:	Python bindings for %{name}
-Group:		Development/Python
-Requires:	%{libname} = %{version}-%{release}
-BuildRequires:	python-devel
-
-%description -n python-%{name}
-Python bindings for %{name}.
 
 %prep
 %autosetup -p1
